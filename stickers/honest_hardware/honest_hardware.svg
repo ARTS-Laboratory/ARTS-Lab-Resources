@@ -5,7 +5,7 @@
    viewBox="0 0 101.6 38.1"
    version="1.1"
    id="svg8"
-   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
    sodipodi:docname="honest_hardware.svg"
    inkscape:export-filename="honest_hardware.png"
    inkscape:export-xdpi="500"
@@ -12199,15 +12199,15 @@
      borderopacity="1.0"
      inkscape:pageopacity="1"
      inkscape:pageshadow="2"
-     inkscape:zoom="2.8284272"
-     inkscape:cx="170.05918"
-     inkscape:cy="120.5617"
+     inkscape:zoom="2.0000001"
+     inkscape:cx="156"
+     inkscape:cy="72.749998"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      inkscape:document-rotation="0"
      showgrid="false"
      inkscape:window-width="1920"
-     inkscape:window-height="1017"
+     inkscape:window-height="1009"
      inkscape:window-x="1072"
      inkscape:window-y="835"
      inkscape:window-maximized="1"
@@ -12215,7 +12215,8 @@
      inkscape:snap-global="false"
      inkscape:showpageshadow="0"
      inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1" />
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:export-bgcolor="#ffffffff" />
   <metadata
      id="metadata5">
     <rdf:RDF>
@@ -37883,7 +37884,7 @@
        x="-5.3669128"
        y="-29.19059"
        clip-path="url(#clipPath8078)"
-       transform="matrix(0.51066852,0,0,0.51066852,175.59047,-21.810673)" />
+       transform="matrix(0.51066852,0,0,0.51066852,129.94084,47.78631)" />
     <image
        width="60.461998"
        height="17.78294"
@@ -37893,7 +37894,7 @@
        x="-5.3669128"
        y="-29.19059"
        clip-path="url(#clipPath8078-3)"
-       transform="matrix(0.51066852,0,0,0.51066852,-65.654667,-31.039944)" />
+       transform="matrix(0.57330687,0,0,0.57330687,2.6054722,38.992343)" />
     <path
        id="rect4267"
        style="opacity:0.99;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1"
@@ -38175,7 +38176,7 @@
          style="stroke-width:0.175715">Σ</tspan></text>
     <g
        id="g343109"
-       transform="matrix(1.1237109,0,0,1.1237109,-10.724464,-2.2459932)">
+       transform="matrix(1.1237109,0,0,1.1237109,-10.724464,-1.7428794)">
       <path
          id="rect4269-5"
          style="opacity:0.99;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.107625;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1"
@@ -38274,23 +38275,23 @@
        transform="matrix(0.79091788,0,0,0.79091788,16.087292,-2.3649617)"><tspan
          x="43.391666"
          y="13.626041"
-         id="tspan38230"><tspan
+         id="tspan2"><tspan
    style="font-weight:bold;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#75000a"
-   id="tspan38228">Hardware Keeps the</tspan><tspan
+   id="tspan1">Hardware Keeps the</tspan><tspan
    y="13.626041"
-   id="tspan38232"> </tspan></tspan><tspan
+   id="tspan3"> </tspan></tspan><tspan
          x="43.391666"
          y="27.16463"
-         id="tspan38236"><tspan
+         id="tspan5"><tspan
    style="font-weight:bold;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#75000a"
-   id="tspan38234">Controls Engineer</tspan><tspan
+   id="tspan4">Controls Engineer</tspan><tspan
    y="27.16463"
-   id="tspan38238"> </tspan></tspan><tspan
+   id="tspan6"> </tspan></tspan><tspan
          x="43.391666"
          y="40.703218"
-         id="tspan38242"><tspan
+         id="tspan8"><tspan
            style="font-weight:bold;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#75000a"
-           id="tspan38240">Honest</tspan></tspan></text>
+           id="tspan7">Honest</tspan></tspan></text>
     <rect
        style="fill:#73000a;fill-opacity:1;stroke:none;stroke-width:0.2032"
        id="rect318865"
@@ -38309,34 +38310,34 @@
        transform="matrix(0.79091788,0,0,0.79091788,80.533909,72.771193)"><tspan
          x="43.391666"
          y="13.626041"
-         id="tspan38246"><tspan
+         id="tspan10"><tspan
    style="font-weight:bold;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#75000a"
-   id="tspan38244">Hardware Keeps the</tspan><tspan
+   id="tspan9">Hardware Keeps the</tspan><tspan
    y="13.626041"
-   id="tspan38248"> </tspan></tspan><tspan
+   id="tspan11"> </tspan></tspan><tspan
          x="43.391666"
          y="27.16463"
-         id="tspan38252"><tspan
+         id="tspan13"><tspan
    style="font-weight:bold;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#75000a"
-   id="tspan38250">Contols Engineer</tspan><tspan
+   id="tspan12">Contols Engineer</tspan><tspan
    y="27.16463"
-   id="tspan38254"> </tspan></tspan><tspan
+   id="tspan14"> </tspan></tspan><tspan
          x="43.391666"
          y="40.703218"
-         id="tspan38258"><tspan
+         id="tspan16"><tspan
            style="font-weight:bold;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#75000a"
-           id="tspan38256">Honest</tspan></tspan></text>
+           id="tspan15">Honest</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.11667px;line-height:90%;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';text-align:center;text-anchor:middle;fill:#75000a;fill-opacity:1;stroke:none;stroke-width:0.2032"
-       x="29.48851"
-       y="36.108112"
+       x="28.694759"
+       y="36.372696"
        id="text332218"><tspan
          sodipodi:role="line"
          id="tspan332216"
          style="font-size:2.11667px;fill:#000000;fill-opacity:1;stroke-width:0.2032"
-         x="29.488512"
-         y="36.108112">ARTS-Lab at the University of South Carolina</tspan></text>
+         x="28.694759"
+         y="36.372696">ARTS-Lab at the University of South Carolina</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:2.11667px;line-height:90%;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';text-align:center;text-anchor:middle;fill:#75000a;fill-opacity:1;stroke:none;stroke-width:0.2032"
@@ -38350,7 +38351,7 @@
          y="55.378246" /></text>
     <g
        id="g349896-3"
-       transform="matrix(0.73459549,0,0,0.73459549,30.101379,49.069182)">
+       transform="matrix(0.73459549,0,0,0.73459549,90.531018,7.7225872)">
       <path
          style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.111524;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
          d="m -23.858798,-27.869262 h 1.4495 v 1.783735 h -1.4495 z m 0,0"
@@ -38630,7 +38631,7 @@
     </g>
     <g
        id="g349896-3-1"
-       transform="matrix(0.73459549,0,0,0.73459549,33.716908,47.922909)">
+       transform="matrix(0.73459549,0,0,0.73459549,94.146547,6.5763142)">
       <path
          style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.111524;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
          d="m -23.858798,-27.869262 h 1.4495 v 1.783735 h -1.4495 z m 0,0"
@@ -38910,7 +38911,7 @@
     </g>
     <g
        id="g349896-3-4"
-       transform="matrix(0.73459549,0,0,0.73459549,37.332436,46.776636)">
+       transform="matrix(0.73459549,0,0,0.73459549,97.762075,5.4300412)">
       <path
          style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.111524;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:1"
          d="m -23.858798,-27.869262 h 1.4495 v 1.783735 h -1.4495 z m 0,0"
